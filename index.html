@@ -1,0 +1,515 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Khush Mehta | MBA Portfolio</title>
+
+<meta name="description" content="MBA Portfolio of Khush Mehta - Finance, Digital Marketing, Equity Research and Business Analytics.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b14;
+  color: #f5f5f5;
+  line-height: 1.7;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #101522;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #252d40;
+}
+
+.logo {
+  color: #b9a2ff;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b9a2ff;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 90px 10%;
+  background: radial-gradient(circle at 80% 30%, #29204b, #080b14 55%);
+}
+
+.tag {
+  color: #b9a2ff;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+h1 span {
+  color: #b9a2ff;
+}
+
+.hero p {
+  color: #b8bdca;
+  max-width: 650px;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  background: #a78bfa;
+  color: #080b14;
+  padding: 12px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.btn:hover {
+  background: #c4b5fd;
+}
+
+.linkedin-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 11px 22px;
+  border: 1px solid #a78bfa;
+  color: #c4b5fd;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.linkedin-btn:hover {
+  background: #a78bfa;
+  color: #080b14;
+}
+
+section {
+  padding: 75px 10%;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.section-title span {
+  color: #a78bfa;
+}
+
+.about {
+  color: #c1c6d2;
+  max-width: 850px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #121827;
+  border: 1px solid #283149;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #a78bfa;
+}
+
+.card h3 {
+  color: #c4b5fd;
+  margin-bottom: 12px;
+}
+
+.card p, .card li {
+  color: #b8bdca;
+  font-size: 14px;
+}
+
+.card ul {
+  padding-left: 18px;
+  margin-top: 12px;
+}
+
+.status {
+  display: inline-block;
+  color: #86efac;
+  background: #123326;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 8px 0 12px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  padding: 10px 17px;
+  border: 1px solid #51447b;
+  border-radius: 25px;
+  color: #d5c9ff;
+  background: #17152a;
+}
+
+.contact {
+  text-align: center;
+  background: #111726;
+}
+
+.contact p {
+  color: #c1c6d2;
+  margin: 8px 0;
+}
+
+.contact a {
+  color: #c4b5fd;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: white;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #858da0;
+  font-size: 13px;
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 5px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="logo">KM.</div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#internships">Internships</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<div class="hero">
+
+  <div class="tag">MBA PROFESSIONAL PORTFOLIO</div>
+
+  <h1>
+    Hello, I'm<br>
+    <span>Khush Mehta.</span>
+  </h1>
+
+  <p>
+    MBA student and aspiring business professional interested in
+    Finance, Digital Marketing, Equity Research, Business Strategy
+    and Data Analytics. I enjoy turning classroom knowledge into
+    practical business solutions.
+  </p>
+
+  <a class="btn" href="#projects">
+    Explore My Work ↓
+  </a>
+
+  <a class="linkedin-btn"
+     href="https://www.linkedin.com/in/khush-mehta-0300062a6/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Connect on LinkedIn ↗
+  </a>
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+  <h2 class="section-title">
+    About <span>Me</span>
+  </h2>
+
+  <p class="about">
+    I am an MBA student at DG Vaishnav School of Management,
+    developing my knowledge in business management, finance,
+    marketing and analytical tools.
+
+    Through internship experiences, academic projects and
+    practical learning, I am exploring different areas of
+    business and financial services.
+
+    My interests include Mutual Funds, Equity Research,
+    Digital Marketing, Financial Analysis and Business Strategy.
+
+    My goal is to build a career where I can contribute to
+    business growth while continuously improving my
+    professional and analytical skills.
+  </p>
+
+</section>
+
+<!-- INTERNSHIPS -->
+
+<section id="internships">
+
+  <h2 class="section-title">
+    Internship <span>Experience</span>
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <h3>Finance Intern</h3>
+
+      <p><b>Chola Securities</b></p>
+
+      <span class="status">Ongoing Internship</span>
+
+      <ul>
+        <li>Learning about Mutual Funds and different investment products.</li>
+        <li>Understanding financial market operations and processes.</li>
+        <li>Developing knowledge of Equity Research.</li>
+        <li>Exploring financial services and investment procedures.</li>
+        <li>Gaining practical exposure to the securities industry.</li>
+      </ul>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Digital Marketing Intern</h3>
+
+      <p><b>Casagrand</b></p>
+
+      <ul>
+        <li>Website page content development.</li>
+        <li>Competitor analysis and market research.</li>
+        <li>Reel shooting and social media content ideas.</li>
+        <li>Website speed testing using PageSpeed Insights.</li>
+        <li>Learning and applying SEO practices.</li>
+      </ul>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Internship 03</h3>
+
+      <p>Details to be added</p>
+
+      <p>Company, role, responsibilities and professional learning.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Internship 04</h3>
+
+      <p>Details to be added</p>
+
+      <p>Company, role, responsibilities and professional learning.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ACADEMIC PROJECTS -->
+
+<section id="projects">
+
+  <h2 class="section-title">
+    Academic <span>Projects</span>
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <h3>Power BI Income Dashboard</h3>
+
+      <p>
+        Explored the difference between DP Income and
+        Depository Income through dashboard reporting
+        and business data analysis.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Mahindra & Mahindra Analysis</h3>
+
+      <p>
+        Studied company performance, financial ratios,
+        business segments and financial position.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Tata Motors Financial Analysis</h3>
+
+      <p>
+        Analysed debt and equity financing using
+        EBIT–EPS analysis and financial calculations.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h3>Cesim Business Simulation</h3>
+
+      <p>
+        Practised business strategy, pricing decisions,
+        regional markets and financial decision-making
+        through a business simulation.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+  <h2 class="section-title">
+    Skills & <span>Tools</span>
+  </h2>
+
+  <div class="skills">
+
+    <span>Mutual Funds – Learning</span>
+    <span>Equity Research – Learning</span>
+    <span>Financial Analysis</span>
+    <span>Digital Marketing</span>
+    <span>SEO Basics</span>
+    <span>Competitor Analysis</span>
+    <span>Microsoft Excel</span>
+    <span>Microsoft PowerPoint</span>
+    <span>Microsoft Word</span>
+    <span>Power BI</span>
+    <span>Canva</span>
+    <span>ChatGPT & AI Tools</span>
+    <span>Business Analysis</span>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+  <h2 class="section-title">
+    Let's <span>Connect</span>
+  </h2>
+
+  <p>
+    Interested in opportunities, collaboration
+    and professional learning.
+  </p>
+
+  <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/khush-mehta-0300062a6/"
+       target="_blank"
+       rel="noopener noreferrer">
+       Visit My LinkedIn Profile ↗
+    </a>
+  </p>
+
+  <p>
+    Email: Add your professional email
+  </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  © 2026 Khush Mehta | MBA Professional Portfolio
+</footer>
+
+</body>
+</html>
