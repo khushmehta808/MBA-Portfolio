@@ -7,9 +7,19 @@
 
 <title>Khush Mehta | MBA Portfolio</title>
 
-<meta name="description" content="MBA Portfolio of Khush Mehta - Finance, Digital Marketing, Equity Research and Business Analytics.">
+<meta name="description" content="Khush Mehta's MBA portfolio covering finance, marketing, retail operations, accounting, business simulation and analytics.">
 
 <style>
+:root {
+  --bg: #080b14;
+  --panel: #121827;
+  --panel2: #171f31;
+  --purple: #b9a2ff;
+  --text: #f5f5f5;
+  --muted: #b8bdca;
+  --border: #293149;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -19,196 +29,279 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #080b14;
-  color: #f5f5f5;
+  background: var(--bg);
+  color: var(--text);
   line-height: 1.7;
+}
+
+a {
+  color: var(--purple);
 }
 
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 22px 8%;
+  padding: 18px 8%;
   background: #101522;
+  border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid #252d40;
 }
 
 .logo {
-  color: #b9a2ff;
-  font-size: 23px;
+  color: var(--purple);
+  font-size: 25px;
   font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
 }
 
 nav a {
   color: #ddd;
   text-decoration: none;
-  margin-left: 20px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #b9a2ff;
-}
-
-.hero {
-  min-height: 75vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 90px 10%;
-  background: radial-gradient(circle at 80% 30%, #29204b, #080b14 55%);
-}
-
-.tag {
-  color: #b9a2ff;
-  letter-spacing: 3px;
   font-size: 13px;
 }
 
+nav a:hover {
+  color: var(--purple);
+}
+
+.hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  padding: 75px 10%;
+  background:
+    radial-gradient(circle at 80% 30%, #29204b, transparent 45%),
+    var(--bg);
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.tag {
+  color: var(--purple);
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
 h1 {
-  font-size: clamp(42px, 7vw, 76px);
+  font-size: clamp(42px, 6vw, 72px);
   line-height: 1.15;
   margin: 20px 0;
 }
 
-h1 span {
-  color: #b9a2ff;
+h1 span,
+.section-title span {
+  color: var(--purple);
 }
 
 .hero p {
-  color: #b8bdca;
-  max-width: 650px;
-  font-size: 18px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.profile {
+  width: 285px;
+  height: 355px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 18px;
+  border: 2px solid var(--purple);
+  box-shadow: 0 15px 50px #0008;
 }
 
 .btn {
   display: inline-block;
-  margin-top: 28px;
-  background: #a78bfa;
-  color: #080b14;
-  padding: 12px 25px;
+  margin-top: 22px;
+  margin-right: 8px;
+  padding: 11px 21px;
   border-radius: 7px;
+  background: var(--purple);
+  color: #080b14;
   text-decoration: none;
   font-weight: bold;
-  width: fit-content;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--purple);
+  color: var(--purple);
 }
 
 .btn:hover {
-  background: #c4b5fd;
-}
-
-.linkedin-btn {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 11px 22px;
-  border: 1px solid #a78bfa;
-  color: #c4b5fd;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.linkedin-btn:hover {
-  background: #a78bfa;
-  color: #080b14;
+  opacity: .85;
 }
 
 section {
-  padding: 75px 10%;
+  padding: 72px 10%;
 }
 
 .section-title {
-  font-size: 32px;
-  margin-bottom: 30px;
-}
-
-.section-title span {
-  color: #a78bfa;
+  font-size: 31px;
+  margin-bottom: 28px;
 }
 
 .about {
-  color: #c1c6d2;
-  max-width: 850px;
+  color: var(--muted);
+  max-width: 900px;
 }
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
   gap: 20px;
 }
 
 .card {
-  background: #121827;
-  border: 1px solid #283149;
-  border-radius: 12px;
-  padding: 25px;
-  transition: 0.3s;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  padding: 24px;
+  transition: .25s;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  border-color: #a78bfa;
+  transform: translateY(-4px);
+  border-color: var(--purple);
 }
 
 .card h3 {
-  color: #c4b5fd;
-  margin-bottom: 12px;
+  color: #cbbaff;
+  margin-bottom: 10px;
 }
 
-.card p, .card li {
-  color: #b8bdca;
+.card p,
+.card li {
+  color: var(--muted);
   font-size: 14px;
 }
 
 .card ul {
   padding-left: 18px;
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
 .status {
   display: inline-block;
   color: #86efac;
   background: #123326;
-  padding: 3px 10px;
   border-radius: 20px;
+  padding: 3px 10px;
   font-size: 12px;
-  margin: 8px 0 12px;
+  margin: 8px 0;
+}
+
+.timeline {
+  border-left: 2px solid var(--purple);
+  padding-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 25px;
+}
+
+.timeline-item h3 {
+  color: #d5c9ff;
+}
+
+.timeline-item p {
+  color: var(--muted);
 }
 
 .skills {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 
 .skills span {
-  padding: 10px 17px;
-  border: 1px solid #51447b;
-  border-radius: 25px;
-  color: #d5c9ff;
   background: #17152a;
+  border: 1px solid #51447b;
+  color: #d5c9ff;
+  border-radius: 25px;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat {
+  background: var(--panel2);
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.stat strong {
+  display: block;
+  color: var(--purple);
+  font-size: 24px;
+}
+
+.stat small {
+  color: var(--muted);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+  background: var(--panel);
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+th {
+  color: #d5c9ff;
+  background: var(--panel2);
+}
+
+td {
+  color: var(--muted);
+}
+
+.highlight {
+  background: linear-gradient(135deg, #17152a, #121827);
+  border-color: #51447b;
 }
 
 .contact {
-  text-align: center;
   background: #111726;
+  text-align: center;
 }
 
 .contact p {
-  color: #c1c6d2;
-  margin: 8px 0;
+  color: var(--muted);
+  margin: 9px 0;
 }
 
 .contact a {
-  color: #c4b5fd;
   text-decoration: none;
-}
-
-.contact a:hover {
-  color: white;
 }
 
 footer {
@@ -218,30 +311,30 @@ footer {
   font-size: 13px;
 }
 
-@media(max-width: 700px) {
+@media(max-width: 760px) {
   header {
     flex-direction: column;
     gap: 12px;
   }
 
   nav {
-    display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
   }
 
-  nav a {
-    margin: 0 5px;
-    font-size: 12px;
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 55px 7%;
+  }
+
+  .profile {
+    width: 220px;
+    height: 275px;
   }
 
   section {
     padding: 55px 7%;
-  }
-
-  .hero {
-    padding: 70px 7%;
   }
 }
 </style>
@@ -250,265 +343,420 @@ footer {
 <body>
 
 <!-- NAVIGATION -->
-
 <header>
   <div class="logo">KM.</div>
 
   <nav>
     <a href="#about">About</a>
-    <a href="#internships">Internships</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
+    <a href="#cesim">Cesim</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <!-- HOME -->
-
 <div class="hero">
+  <div class="hero-content">
+    <div class="tag">MBA PROFESSIONAL PORTFOLIO</div>
 
-  <div class="tag">MBA PROFESSIONAL PORTFOLIO</div>
+    <h1>Hello, I'm<br><span>Khush Mehta.</span></h1>
 
-  <h1>
-    Hello, I'm<br>
-    <span>Khush Mehta.</span>
-  </h1>
+    <p>
+      MBA student in Finance and Marketing with experience
+      across stock broking, retail operations, digital marketing
+      and accounting. Interested in financial analysis,
+      equity research, business strategy and analytics.
+    </p>
 
-  <p>
-    MBA student and aspiring business professional interested in
-    Finance, Digital Marketing, Equity Research, Business Strategy
-    and Data Analytics. I enjoy turning classroom knowledge into
-    practical business solutions.
-  </p>
+    <a class="btn" href="Khush-Mehta-Resume.pdf" download>
+      Download Resume
+    </a>
 
-  <a class="btn" href="#projects">
-    Explore My Work ↓
-  </a>
+    <a class="btn btn-outline"
+       href="https://www.linkedin.com/in/khush-mehta-0300062a6/"
+       target="_blank" rel="noopener noreferrer">
+      LinkedIn Profile ↗
+    </a>
+  </div>
 
-  <a class="linkedin-btn"
-     href="https://www.linkedin.com/in/khush-mehta-0300062a6/"
-     target="_blank"
-     rel="noopener noreferrer">
-    Connect on LinkedIn ↗
-  </a>
-
+  <img src="profile.webp"
+       alt="Khush Mehta professional photograph"
+       class="profile">
 </div>
 
-<!-- ABOUT ME -->
-
+<!-- ABOUT -->
 <section id="about">
-
-  <h2 class="section-title">
-    About <span>Me</span>
-  </h2>
+  <h2 class="section-title">About <span>Me</span></h2>
 
   <p class="about">
-    I am an MBA student at DG Vaishnav School of Management,
-    developing my knowledge in business management, finance,
-    marketing and analytical tools.
+    I am pursuing an MBA in Finance and Marketing at
+    DG Vaishnav School of Management, Chennai. I completed
+    my B.Com in Corporate Secretaryship from DG Vaishnav College.
 
-    Through internship experiences, academic projects and
-    practical learning, I am exploring different areas of
-    business and financial services.
+    My internship experience covers stock broking and investments,
+    retail operations, digital marketing and accounting.
+    My academic work includes financial analysis, a retail
+    dashboard and business simulation.
 
-    My interests include Mutual Funds, Equity Research,
-    Digital Marketing, Financial Analysis and Business Strategy.
-
-    My goal is to build a career where I can contribute to
-    business growth while continuously improving my
-    professional and analytical skills.
+    I am interested in understanding businesses through
+    financial information, market research and analytical tools.
   </p>
-
 </section>
 
-<!-- INTERNSHIPS -->
+<!-- EDUCATION -->
+<section id="education">
+  <h2 class="section-title">My <span>Education</span></h2>
 
-<section id="internships">
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>MBA – Finance & Marketing</h3>
+      <p>DG Vaishnav School of Management, Chennai</p>
+      <p>2025–2027 | CGPA: 7.3 (Pursuing)</p>
+    </div>
 
-  <h2 class="section-title">
-    Internship <span>Experience</span>
-  </h2>
+    <div class="timeline-item">
+      <h3>B.Com – Corporate Secretaryship</h3>
+      <p>DG Vaishnav College, Chennai</p>
+      <p>2022–2025 | CGPA: 6.7</p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Class 12 – Higher Secondary</h3>
+      <p>Terapanth Jain Vidyalaya, Chennai</p>
+      <p>2021–2022 | 87%</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <h2 class="section-title">Internship <span>Experience</span></h2>
 
   <div class="cards">
 
     <div class="card">
-
-      <h3>Finance Intern</h3>
-
-      <p><b>Chola Securities</b></p>
-
-      <span class="status">Ongoing Internship</span>
-
+      <h3>Chola Securities</h3>
+      <p><b>Intern – Stock Broking & Investments</b></p>
+      <span class="status">Ongoing as per resume</span>
+      <p>November 2026 – January 2027</p>
       <ul>
-        <li>Learning about Mutual Funds and different investment products.</li>
-        <li>Understanding financial market operations and processes.</li>
-        <li>Developing knowledge of Equity Research.</li>
-        <li>Exploring financial services and investment procedures.</li>
-        <li>Gaining practical exposure to the securities industry.</li>
+        <li>Gaining exposure to brokerage operations, mutual funds and equity research.</li>
+        <li>Analysing companies using TradingView for technical analysis.</li>
+        <li>Using Screener for fundamental analysis.</li>
+        <li>Evaluating business strength and investment potential.</li>
       </ul>
-
     </div>
 
     <div class="card">
-
-      <h3>Digital Marketing Intern</h3>
-
-      <p><b>Casagrand</b></p>
-
+      <h3>Pantaloons</h3>
+      <p><b>Retail Operations Intern</b></p>
+      <p>Aditya Birla Fashion and Retail Ltd.</p>
+      <p>May – June 2026</p>
       <ul>
-        <li>Website page content development.</li>
-        <li>Competitor analysis and market research.</li>
-        <li>Reel shooting and social media content ideas.</li>
-        <li>Website speed testing using PageSpeed Insights.</li>
-        <li>Learning and applying SEO practices.</li>
+        <li>Handled 10+ POS billing transactions daily.</li>
+        <li>Advised 200+ customers on product selection.</li>
       </ul>
-
     </div>
 
     <div class="card">
-
-      <h3>Internship 03</h3>
-
-      <p>Details to be added</p>
-
-      <p>Company, role, responsibilities and professional learning.</p>
-
+      <h3>Casagrand – Digilogy Project</h3>
+      <p><b>Digital Marketing Intern – Website UX & SEO</b></p>
+      <p>December 2025 – January 2026</p>
+      <ul>
+        <li>Analysed feedback from 30 customers.</li>
+        <li>Reported 25+ website issues to the team.</li>
+        <li>Created SEO-friendly content using keyword research across 5 client domains.</li>
+        <li>Benchmarked competitors and tracked market trends.</li>
+      </ul>
     </div>
 
     <div class="card">
-
-      <h3>Internship 04</h3>
-
-      <p>Details to be added</p>
-
-      <p>Company, role, responsibilities and professional learning.</p>
-
+      <h3>Pawan Mohata & Co.</h3>
+      <p><b>Accounting Intern – Chartered Accountants</b></p>
+      <p>May – June 2024</p>
+      <ul>
+        <li>Recorded financial transactions for 15 client companies in Tally Prime.</li>
+        <li>Supported statutory compliance, documentation and audit review of client accounts.</li>
+      </ul>
     </div>
 
   </div>
-
 </section>
 
-<!-- ACADEMIC PROJECTS -->
-
+<!-- PROJECTS -->
 <section id="projects">
+  <h2 class="section-title">Academic <span>Projects</span></h2>
 
-  <h2 class="section-title">
-    Academic <span>Projects</span>
-  </h2>
+  <div class="cards">
+
+    <div class="card highlight">
+      <h3>Pantaloons Retail Dashboard</h3>
+      <p>
+        Dashboard created using secondary data to track
+        yearly transactions, sales targets, billing terminals,
+        footfalls and product category sales.
+      </p>
+      <a class="btn" href="pantaloons-retail-dashboard.pbix" download>
+        Download PBIX
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Tata Motors – Altman Z-Score</h3>
+      <p>
+        Calculated an Altman Z-Score of 2.16,
+        which falls in the grey zone.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>TCS – CAPM Analysis</h3>
+      <p>
+        Estimated an expected return of 5.35%
+        for FY 2024–25 using CAPM.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Other Finance Projects</h3>
+      <p>
+        Cash flow analysis, ratio analysis and
+        capital budgeting.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CESIM -->
+<section id="cesim">
+  <h2 class="section-title">Cesim Global <span>Challenge</span></h2>
+
+  <div class="card highlight">
+    <p>
+      <b>Business Simulation Project</b>
+    </p>
+
+    <p>
+      Participated in the Cesim Global Challenge business
+      simulation, making decisions related to technology,
+      regional markets, pricing, production, research and
+      development, and financing.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <strong>₹36.6M</strong>
+        <small>Revenue</small>
+      </div>
+
+      <div class="stat">
+        <strong>₹11.49M</strong>
+        <small>Profit</small>
+      </div>
+
+      <div class="stat">
+        <strong>88%</strong>
+        <small>In-house production</small>
+      </div>
+
+      <div class="stat">
+        <strong>12%</strong>
+        <small>Outsourcing</small>
+      </div>
+    </div>
+
+    <h3>Market Strategy</h3>
+    <p>
+      Focused on Technology 1 and Technology 2 across
+      India, South Korea and Europe. Technology 3 was
+      not included in the selected strategy.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Market</th>
+            <th>Technology 1 Share</th>
+            <th>Technology 2 Share</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>India</td>
+            <td>11%</td>
+            <td>18%</td>
+          </tr>
+          <tr>
+            <td>South Korea</td>
+            <td>8%</td>
+            <td>17%</td>
+          </tr>
+          <tr>
+            <td>Europe</td>
+            <td>5%</td>
+            <td>10%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:22px;">Key Decisions</h3>
+    <ul>
+      <li>Focused on Technology 1 and Technology 2.</li>
+      <li>Allocated R&D investment of ₹200K to Technology 1 and ₹600K to Technology 2.</li>
+      <li>Kept Technology 3 and Technology 4 R&D at zero.</li>
+      <li>Used an 88% in-house and 12% outsourcing production mix.</li>
+      <li>Considered pricing and promotional decisions across all three markets.</li>
+      <li>Worked on reducing debt and financing costs while improving profitability.</li>
+    </ul>
+
+    <p style="margin-top:18px;">
+      <b>Learning areas:</b> Strategic decision-making,
+      international market analysis, pricing, production
+      planning, R&D allocation and financial management.
+    </p>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <h2 class="section-title">Leadership & <span>Achievements</span></h2>
 
   <div class="cards">
 
     <div class="card">
-
-      <h3>Power BI Income Dashboard</h3>
-
+      <h3>Placement Coordinator</h3>
       <p>
-        Explored the difference between DP Income and
-        Depository Income through dashboard reporting
-        and business data analysis.
+        Elected Placement Coordinator at the College
+        Placement & Internship Cell. Connected 60+ students
+        with recruiters and served as the main contact
+        between students and companies.
       </p>
-
     </div>
 
     <div class="card">
-
-      <h3>Mahindra & Mahindra Analysis</h3>
-
+      <h3>Event Coordination</h3>
       <p>
-        Studied company performance, financial ratios,
-        business segments and financial position.
+        Coordinated college events: Absolute, Finbeta,
+        Confluence and COMBAT.
       </p>
-
     </div>
 
     <div class="card">
-
-      <h3>Tata Motors Financial Analysis</h3>
-
-      <p>
-        Analysed debt and equity financing using
-        EBIT–EPS analysis and financial calculations.
-      </p>
-
-    </div>
-
-    <div class="card">
-
-      <h3>Cesim Business Simulation</h3>
-
-      <p>
-        Practised business strategy, pricing decisions,
-        regional markets and financial decision-making
-        through a business simulation.
-      </p>
-
+      <h3>Achievements</h3>
+      <ul>
+        <li>Runner-up, college badminton tournament.</li>
+        <li>Ranked among the Top 13 in college rankings.</li>
+      </ul>
     </div>
 
   </div>
+</section>
 
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <h2 class="section-title">Certifications & <span>Learning</span></h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>SWAYAM</h3>
+      <p>Product Management course certification.</p>
+    </div>
+
+    <div class="card">
+      <h3>Goldman Sachs – Forage</h3>
+      <p>Internal Audit Job Simulation – October 2026.</p>
+    </div>
+
+    <div class="card">
+      <h3>Red Bull – Forage</h3>
+      <p>Sales Simulation – customer engagement and needs-based selling.</p>
+    </div>
+
+    <div class="card">
+      <h3>Asia Pacific University, Malaysia</h3>
+      <p>Emerging Markets & Cross-Cultural Business short course.</p>
+    </div>
+
+  </div>
 </section>
 
 <!-- SKILLS -->
-
 <section id="skills">
-
-  <h2 class="section-title">
-    Skills & <span>Tools</span>
-  </h2>
+  <h2 class="section-title">Skills & <span>Tools</span></h2>
 
   <div class="skills">
-
-    <span>Mutual Funds – Learning</span>
-    <span>Equity Research – Learning</span>
-    <span>Financial Analysis</span>
-    <span>Digital Marketing</span>
-    <span>SEO Basics</span>
+    <span>Technical Analysis – TradingView</span>
+    <span>Fundamental Analysis – Screener</span>
+    <span>Ratio Analysis</span>
+    <span>Cash Flow Analysis</span>
+    <span>Capital Budgeting</span>
+    <span>Altman Z-Score</span>
+    <span>CAPM</span>
+    <span>Mutual Funds</span>
+    <span>Tally Prime</span>
+    <span>MS Excel</span>
+    <span>Google Sheets</span>
+    <span>Internal Audit</span>
+    <span>Risk Assessment</span>
+    <span>SEO</span>
+    <span>Content Writing</span>
+    <span>Website UX Feedback</span>
     <span>Competitor Analysis</span>
-    <span>Microsoft Excel</span>
-    <span>Microsoft PowerPoint</span>
-    <span>Microsoft Word</span>
+    <span>Sales</span>
+    <span>Retail Billing</span>
+    <span>Inventory</span>
     <span>Power BI</span>
+    <span>R Programming</span>
+    <span>SPSS</span>
     <span>Canva</span>
-    <span>ChatGPT & AI Tools</span>
-    <span>Business Analysis</span>
-
+    <span>ChatGPT</span>
+    <span>Gemini</span>
+    <span>Claude</span>
+    <span>Genspark</span>
   </div>
 
+  <h3 style="margin-top:25px;color:#cbbaff;">Languages</h3>
+  <p style="color:#b8bdca;">English | Hindi | Tamil</p>
+
+  <h3 style="margin-top:20px;color:#cbbaff;">Strengths</h3>
+  <p style="color:#b8bdca;">
+    Communication | Teamwork | Time Management |
+    Attention to Detail | Customer Service |
+    Problem-solving | Leadership
+  </p>
 </section>
 
 <!-- CONTACT -->
-
 <section id="contact" class="contact">
+  <h2 class="section-title">Let's <span>Connect</span></h2>
 
-  <h2 class="section-title">
-    Let's <span>Connect</span>
-  </h2>
+  <p>Chennai, Tamil Nadu</p>
 
   <p>
-    Interested in opportunities, collaboration
-    and professional learning.
+    Email:
+    <a href="mailto:khushmehta2808@gmail.com">
+      khushmehta2808@gmail.com
+    </a>
   </p>
 
   <p>
     LinkedIn:
     <a href="https://www.linkedin.com/in/khush-mehta-0300062a6/"
-       target="_blank"
-       rel="noopener noreferrer">
-       Visit My LinkedIn Profile ↗
+       target="_blank" rel="noopener noreferrer">
+      View LinkedIn Profile ↗
     </a>
   </p>
-
-  <p>
-    Email: Add your professional email
-  </p>
-
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-  © 2026 Khush Mehta | MBA Professional Portfolio
+  © 2026 Khush Mehta | MBA Portfolio
 </footer>
 
 </body>
